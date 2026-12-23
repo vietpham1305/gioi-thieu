@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phạm Quốc Việt | Sinh viên CNTT, ĐH Giao thông Vận tải</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<style>
+:root{--blue:#0b3d91;--signal:#f5b700;--paper:#f3f6fa;--ink:#14213d;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif}
+header{background:var(--blue);color:var(--white);border-bottom:8px solid var(--signal)}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px}
+.hero{display:flex;gap:28px;align-items:center}
+.hero img{width:132px;height:132px;border-radius:50%;border:5px solid var(--signal);object-fit:cover;flex:none}
+h1{margin:0;font-size:clamp(2rem,7vw,3.2rem);line-height:1.15;font-weight:800}
+h2{font-size:1.4rem;color:var(--blue);margin:36px 0 12px}
+nav a{color:var(--white);margin-right:18px}
+a{color:var(--blue)}
+/* Lộ trình học phần vẽ như một tuyến đường có các trạm */
+.route{list-style:none;margin:0;padding:0}
+.route li{position:relative;padding:0 0 18px 34px}
+.route li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--white);border:4px solid var(--blue)}
+.route li:not(:last-child)::after{content:"";position:absolute;left:7px;top:22px;bottom:-4px;width:4px;background:var(--blue)}
+.route li.now::before{background:var(--signal)}
+.table-box{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--white)}
+th,td{border:1px solid #c5d0e0;padding:8px 12px;text-align:left}
+th{background:var(--blue);color:var(--white)}
+form{display:grid;gap:12px;max-width:480px}
+label{font-weight:600;display:grid;gap:4px}
+input,textarea{font:inherit;padding:10px;border:2px solid #9fb0cc;border-radius:6px;width:100%}
+button{font:inherit;font-weight:600;background:var(--signal);color:var(--ink);border:0;border-radius:6px;padding:12px;cursor:pointer}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+footer{background:var(--ink);color:var(--white);margin-top:40px}
+@media(max-width:540px){.hero{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="hero">
+      <img src="anh-dai-dien.svg" alt="Ảnh đại diện của Phạm Quốc Việt">
+      <div>
+        <h1>Phạm Quốc Việt</h1>
+        <p>Sinh viên lớp CNTT3-K67, ngành Công nghệ thông tin, Trường Đại học Giao thông Vận tải.</p>
+        <nav><a href="#gioi-thieu">Giới thiệu</a><a href="#lo-trinh">Lộ trình</a><a href="#lien-he">Liên hệ</a></nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="gioi-thieu">
+    <h2>Giới thiệu</h2>
+    <p>Mình đang học học phần Nhập môn ngành Công nghệ thông tin. Trang này là sản phẩm của bài thực hành về mạng máy tính và Internet, được viết bằng HTML5 và CSS.</p>
+    <h2>Mục tiêu trong học kỳ</h2>
+    <ul>
+      <li>Hiểu cách máy tính và mạng Internet hoạt động.</li>
+      <li>Viết được trang web đơn giản, hiển thị tốt trên điện thoại.</li>
+      <li>Biết tự bảo vệ tài khoản và kiểm chứng thông tin trên mạng.</li>
+    </ul>
+  </section>
+
+  <section id="lo-trinh">
+    <h2>Lộ trình học phần</h2>
+    <ol class="route">
+      <li>Hệ thống máy tính và biểu diễn thông tin</li>
+      <li>Tư duy giải quyết vấn đề và thuật toán</li>
+      <li>Nghề nghiệp CNTT và lộ trình học tập</li>
+      <li class="now">Mạng máy tính và Internet (bài hiện tại)</li>
+      <li>Xu hướng CNTT, báo cáo và thuyết trình</li>
+    </ol>
+    <h2>Công cụ dùng trong bài 4</h2>
+    <div class="table-box">
+      <table>
+        <tr><th>Công cụ</th><th>Dùng để làm gì</th></tr>
+        <tr><td>Command Prompt</td><td>Xem cấu hình và kiểm tra kết nối mạng</td></tr>
+        <tr><td>DevTools</td><td>Quan sát các yêu cầu HTTP của trang web</td></tr>
+        <tr><td>Cisco Packet Tracer</td><td>Mô phỏng mạng LAN</td></tr>
+        <tr><td>GitHub Pages</td><td>Đưa trang web lên Internet qua HTTPS</td></tr>
+      </table>
+    </div>
+    <p>Xem thêm: <a href="https://www.utc.edu.vn">Trường Đại học Giao thông Vận tải</a> và <a href="https://fit.utc.edu.vn">Khoa Công nghệ thông tin</a>.</p>
+  </section>
+
+  <section id="lien-he">
+    <h2>Liên hệ</h2>
+    <form id="form">
+      <label>Họ tên <input name="ten" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Lời nhắn <textarea name="nhan" rows="4" required></textarea></label>
+      <button type="submit">Gửi lời nhắn</button>
+      <p id="kq" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer><div class="wrap">Phạm Quốc Việt, CNTT3-K67</div></footer>
+<script>
+document.getElementById('form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('kq').textContent = 'Đây là biểu mẫu minh hoạ nên lời nhắn chưa được gửi đi.';
+});
+</script>
+</body>
+</html>
